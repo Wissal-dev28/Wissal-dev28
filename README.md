@@ -1,134 +1,179 @@
 
+<div align="center">
 
-\<!-- ═══════════════════ HEADER ═══════════════════ -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Wissal%20Dev&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Java%20%7C%20Full%20Stack%20%7C%20AI&descSize=17&descAlignY=58" width="100%" />
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:312E81,100:7C3AED&height=220&section=header&text=WISSAL%20WAHSOUSSE&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20JAVA%20%26%20FULL-STACK%20DEVELOPER&descAlignY=60&descSize=14](https://capsule-render.vercel.app/api?type=waving\&color=0:09090F,50:312E81,100:7C3AED\&height=220\&section=header\&text=WISSAL%20WAHSOUSSE\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20JAVA%20%26%20FULL-STACK%20DEVELOPER\&descAlignY=60\&descSize=14)" width="100%" />
-\</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+modern+web+applications;Java+%26+Spring+Boot+Developer;Exploring+AI+%26+Intelligent+Solutions;Always+learning%2C+always+building" />
 
-\<h2 align="center">
-&#x20; Engineering Solutions. Building Impact.
-\</h2>
+<br/>
 
-\<p align="center">   Software Engineering Graduate passionate about designing   \<br/>   scalable backend systems and modern web applications.   \<br/>   Focused on Java, Spring Boot, software architecture and emerging technologies. \</p>
+<a href="https://linkedin.com/in/wissal-wahsousse">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/wissal-wahsousse](https://www.linkedin.com/in/wissal-wahsousse)">     \<img src="[https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:wissalwahsousse\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<a href="https://github.com/Wissal-dev28">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=Wissal-dev28&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
-
-\<!-- ═══════════════════ ABOUT ═══════════════════ -->
 
 ## 👩‍💻 About Me
 
-```java
-public class Wissal {
+Hello! I'm **Wissal**, a Software Engineer specialized in Software Development and Information Technologies, based in Morocco 🇲🇦.
 
-    String role = "Software Engineer";
-    String specialization = "Full-Stack Java Development";
+I'm passionate about designing and building modern, scalable and user-friendly applications.
 
-    String[] interests = {
-        "Backend Engineering",
-        "Software Architecture",
-        "Web Development",
-        "Artificial Intelligence"
-    };
-
-    String currentFocus = "Building better software, one project at a time.";
-}
-```
-
-- 🎓 Software Engineering Graduate.
-- ☕ Interested in Java ecosystem and backend development.
-- 🏗️ Experienced with REST APIs and microservices architecture.
-- 🌐 Building modern web applications.
-- 🤖 Exploring AI integration and data-driven applications.
+- 💻 Focused on **Java, Spring Boot and Full Stack Development**.
+- 🌐 Experienced in building REST APIs and web applications.
+- 🤖 Exploring Artificial Intelligence and Generative AI integration.
+- 🏗️ Interested in software architecture, microservices and clean code.
+- 🚀 Constantly learning and developing practical projects.
+- 🎯 Open to opportunities in Software Engineering and Full Stack Development.
 
 ---
 
-\<!-- ═══════════════════ TECH STACK ═══════════════════ -->
-
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,maven](https://skillicons.dev/icons?i=java,spring,maven)" />
-\</p>
-
-\<p>   \<img src="[https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square\&logo=springsecurity\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/REST%20APIs-30363D?style=flat-square](https://img.shields.io/badge/REST%20APIs-30363D?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Microservices-30363D?style=flat-square](https://img.shields.io/badge/Microservices-30363D?style=flat-square)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,python,php" />
+</p>
 
 ### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,javascript,react,angular,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,javascript,react,angular,nextjs,tailwind)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
+</p>
 
-### Databases
+### Databases & Messaging
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,oracle,mongodb](https://skillicons.dev/icons?i=postgres,mysql,oracle,mongodb)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+<img src="https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white" />
+<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
+</p>
 
-### DevOps & Tools
+### DevOps, Tools & AI
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=docker,git,github,gitlab,postman,vscode,idea](https://skillicons.dev/icons?i=docker,git,github,gitlab,postman,vscode,idea)" /> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,gitlab,linux,postman,vscode,idea" />
+</p>
 
-### AI & Data — Exploring
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,tensorflow](https://skillicons.dev/icons?i=python,tensorflow)" /> \</p>
+<p>
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" />
+<img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=flat-square" />
+</p>
 
 ---
-
-\<!-- ═══════════════════ PROJECTS ═══════════════════ -->
 
 ## 🚀 Featured Projects
 
-### GETEAM — AI-Powered Recruitment Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A data-driven recruitment platform connecting companies with developers through intelligent candidate recommendations.
+<h3>🎬 Cinephile</h3>
 
-**Technologies:** Java · Spring Boot · Next.js · PostgreSQL · RabbitMQ · Keycloak · Docker
+Movie exploration and management application with discovery, favorites and watchlists.
 
-### AI-Powered RAG Chatbot
+**Technologies:** Java, Spring Boot, Thymeleaf, MySQL, TMDB API, Spring Security.
 
-An intelligent conversational application integrating Retrieval-Augmented Generation to provide context-aware answers using external knowledge sources.
+<a href="https://github.com/Wissal-dev28/Cinephile">View Repository →</a>
 
-**Technologies:** Java · Spring AI · RAG · Vector Database · LLM
+</td>
+<td width="50%" valign="top">
+
+<h3>🤖 Habit Tracker AI</h3>
+
+Intelligent habit tracking application with progress monitoring and AI-powered recommendations.
+
+**Technologies:** Spring Boot, Python, Flask, JavaScript, Claude API.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>📚 Smart Library Management</h3>
+
+Library management solution designed to organize books and simplify library operations.
+
+**Technologies:** Java, Spring Boot, Database Technologies.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧠 GETEAM</h3>
+
+AI-powered recruitment platform supporting candidate enrichment and intelligent job matching.
+
+**Technologies:** Spring Boot, Next.js, PostgreSQL, Keycloak, RabbitMQ, Docker, Microservices.
+
+</td>
+</tr>
+</table>
 
 ---
-
-\<!-- ═══════════════════ GITHUB STATS ═══════════════════ -->
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Wissal-dev28&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=Wissal-dev28\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github\&bg_color=0D1117\&title_color=A78BFA\&icon_color=7C3AED\&text_color=C9D1D9)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Wissal-dev28&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Wissal-dev28\&layout=compact\&theme=github_dark\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" />
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=Wissal-dev28&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Wissal-dev28\&theme=github-dark-blue\&hide_border=true\&background=0D1117\&ring=7C3AED\&fire=A78BFA\&currStreakLabel=A78BFA)" />
-\</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Wissal-dev28&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wissal-dev28&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Wissal-dev28&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
-
-\<!-- ═══════════════════ ACTIVITY ═══════════════════ -->
 
 ## 📈 Contribution Activity
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Wissal-dev28&bg_color=0D1117&color=C9D1D9&line=7C3AED&point=A78BFA&area=true&area_color=312E81&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Wissal-dev28\&bg_color=0D1117\&color=C9D1D9\&line=7C3AED\&point=A78BFA\&area=true\&area_color=312E81\&hide_border=true)" width="100%" /> \</p>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Wissal-dev28&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
 
 ---
 
-\<!-- ═══════════════════ FOOTER ═══════════════════ -->
+## 🌱 Currently Exploring
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090F&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:312E81,100:09090F\&height=100\&section=footer)" width="100%" /> \</p>
-
-\<p align="center">   \<i>Always learning. Always building. Always improving.\</i> \</p>
-
+- Advanced Spring Boot & Spring Security.
+- Modern Full Stack Architecture.
+- AI integration in web applications.
+- Scalable and distributed systems.
+- Software engineering best practices.
 
 ---
 
-<p align="center">
-  <b>Always Learning • Always Building • Always Improving</b>
-</p>
+## 🤝 Let's Connect!
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:09090F&height=100&section=footer" width="100%" />
-</p>
+<div align="center">
+
+<a href="https://linkedin.com/in/wissal-wahsousse">
+<img src="https://img.shields.io/badge/LinkedIn-Wissal%20Wahsousse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/Wissal-dev28">
+<img src="https://img.shields.io/badge/GitHub-Wissal--dev28-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my profile! ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+
+</div>
